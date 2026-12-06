@@ -1,0 +1,420 @@
+/* Basic Page Reset & Solid Pista Green Background */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e3f5ea;
+    color: #164e36;
+    line-height: 1.6;
+}
+
+/* Top Pill Navbar (Exact Contact Page Design) */
+header {
+    width: 90%;
+    max-width: 1050px;
+    margin: 22px auto;
+    padding: 15px 28px;
+    background-color: #ffffff;
+    border: 2px solid #9bd1ae;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #164e36;
+}
+
+nav a {
+    text-decoration: none;
+    color: #1e6244;
+    margin: 0 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+    color: #164e36;
+    text-decoration: underline;
+}
+
+.talk-btn {
+    display: inline-block;
+    background-color: #164e36;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 25px;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+.talk-btn:hover {
+    background-color: #1e6244;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Footer Section */
+footer {
+    background-color: #164e36;
+    border-top: 3px solid #9bd1ae;
+    padding: 40px 5% 25px;
+    color: #e3f5ea;
+}
+
+.footer-row {
+    width: 90%;
+    max-width: 1050px;
+    margin: 0 auto 28px;
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.footer-brand {
+    width: 35%;
+}
+
+.footer-brand h3 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #bce5ca;
+    margin-bottom: 10px;
+}
+
+.footer-col h4 {
+    font-size: 14px;
+    color: #bce5ca;
+    margin-bottom: 10px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col li,
+.footer-col p,
+.footer-brand p {
+    font-size: 13px;
+    color: #e3f5ea;
+    margin-bottom: 6px;
+}
+
+.footer-col a {
+    text-decoration: none;
+    color: #e3f5ea;
+}
+
+.footer-col a:hover {
+    color: #9bd1ae;
+    text-decoration: underline;
+}
+
+.copyright {
+    width: 90%;
+    max-width: 1050px;
+    margin: 0 auto;
+    border-top: 1px solid #2b7a57;
+    padding-top: 18px;
+    text-align: center;
+    color: #bce5ca;
+    font-size: 12px;
+}
+
+.copyright a {
+    color: #bce5ca;
+    text-decoration: none;
+}
+
+.copyright a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 760px) {
+    header {
+        flex-direction: column;
+        border-radius: 20px;
+        gap: 12px;
+        text-align: center;
+    }
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+    }
+    .footer-row {
+        flex-direction: column;
+    }
+    .footer-brand {
+        width: 100%;
+    }
+}
+
+/* Main Content Wrapper */
+main {
+    width: 90%;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* Small Rounded Pill Tags */
+small {
+    display: inline-block;
+    background-color: #bce5ca;
+    border: 1px solid #9bd1ae;
+    color: #164e36;
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.9px;
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+}
+
+/* Part 1: Hero Section */
+.hero {
+    text-align: center;
+    padding: 38px 20px 44px;
+}
+
+.hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 44px;
+    line-height: 1.2;
+    max-width: 720px;
+    margin: 0 auto 16px;
+    color: #164e36;
+}
+
+.hero h1 span {
+    font-style: italic;
+    color: #1e6244;
+}
+
+.hero p {
+    color: #1e6244;
+    font-size: 16px;
+    max-width: 580px;
+    margin: 0 auto;
+}
+
+/* Part 2: Services Section (2 Boxes Side-by-Side per Row) */
+.services-section {
+    margin-bottom: 36px;
+}
+
+.services-section h2 {
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+    margin-bottom: 24px;
+    color: #164e36;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.card {
+    width: 50%;
+    background-color: #ffffff;
+    border: 2px solid #9bd1ae;
+    border-radius: 18px;
+    padding: 22px;
+}
+
+.card:hover {
+    background-color: #f4fbf7;
+    border-color: #164e36;
+}
+
+/* Rectangular Compact Picture inside Each Card */
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 14px;
+    border: 1px solid #9bd1ae;
+}
+
+.card h3 {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #164e36;
+}
+
+.card p {
+    font-size: 14px;
+    color: #1e6244;
+    margin-bottom: 14px;
+}
+
+.card a {
+    display: inline-block;
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    color: #164e36;
+    background-color: #bce5ca;
+    padding: 7px 15px;
+    border-radius: 14px;
+    text-decoration: none;
+    border: 1px solid #9bd1ae;
+}
+
+.card a:hover {
+    background-color: #164e36;
+    color: #ffffff;
+}
+
+/* Part 3: Strategy Split Card */
+.strategy-box {
+    background-color: #ffffff;
+    border: 2px solid #9bd1ae;
+    border-radius: 22px;
+    padding: 36px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 36px;
+}
+
+.strategy-left {
+    width: 52%;
+}
+
+.strategy-left h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 29px;
+    line-height: 1.25;
+    margin-bottom: 14px;
+    color: #164e36;
+}
+
+.strategy-left p {
+    font-size: 14px;
+    color: #1e6244;
+    margin-bottom: 22px;
+}
+
+.outline-btn {
+    display: inline-block;
+    font-family: "Trebuchet MS", sans-serif;
+    background-color: #bce5ca;
+    border: 2px solid #164e36;
+    color: #164e36;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.outline-btn:hover {
+    background-color: #164e36;
+    color: #ffffff;
+}
+
+.strategy-right {
+    width: 48%;
+}
+
+.strategy-right img {
+    width: 100%;
+    height: 215px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #9bd1ae;
+    display: block;
+    margin-bottom: 14px;
+}
+
+.strategy-right ul {
+    padding-left: 20px;
+    font-size: 14px;
+    color: #164e36;
+}
+
+.strategy-right li {
+    margin-bottom: 6px;
+}
+
+/* Part 4: Bottom Dark Green Call-to-Action Banner */
+.cta-box {
+    text-align: center;
+    background-color: #164e36;
+    border: 3px solid #9bd1ae;
+    border-radius: 22px;
+    padding: 46px 25px;
+    margin-bottom: 50px;
+}
+
+.cta-box h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 31px;
+    margin-bottom: 12px;
+    color: #bce5ca;
+}
+
+.cta-box h2 span {
+    font-style: italic;
+    color: #ffffff;
+}
+
+.cta-box p {
+    font-size: 15px;
+    color: #e3f5ea;
+    max-width: 520px;
+    margin: 0 auto 24px;
+}
+
+.cta-talk-btn {
+    display: inline-block;
+    background-color: #bce5ca;
+    color: #164e36;
+    padding: 12px 26px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cta-talk-btn:hover {
+    background-color: #9bd1ae;
+}
+
+/* Mobile Screen Responsive */
+@media screen and (max-width: 720px) {
+    .row,
+    .strategy-box {
+        flex-direction: column;
+    }
+
+    .card,
+    .strategy-left,
+    .strategy-right {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
